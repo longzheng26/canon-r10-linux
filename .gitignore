@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+*.AppImage
+*.tar.gz
+debug_frames/
+r10_test_scan*.png
+r10_duplex_test*.png
+.pytest_cache/
+.DS_Store

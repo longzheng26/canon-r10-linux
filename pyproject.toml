@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canon-r10-linux"
+version = "0.2.0"
+description = "Native Linux driver, sleek Qt6 studio GUI, CLI, and eSCL AirScan bridge for Canon imageFORMULA R10"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "Pillow>=9.5",
+]
+
+[project.optional-dependencies]
+gui = [
+    "PySide6-Essentials>=6.6",
+]
+
+[project.scripts]
+r10scan = "canon_r10.cli:main"
+r10gui = "canon_r10.app:main"
+r10-escl = "canon_r10.escl:main"
+
+[tool.setuptools.packages.find]
+include = ["canon_r10*"]
+
+[tool.setuptools.package-data]
+canon_r10 = ["assets/*.svg"]
